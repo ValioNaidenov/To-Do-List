@@ -1,0 +1,13 @@
+
+.todo-list { display: block; }
+.todo-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.todo-item { border: 1px solid #e5e7eb; padding: 1rem; border-radius: .75rem; }
+.todo-title { margin: 0 0 .25rem 0; font-size: 1.125rem; line-height: 1.4; }
+.todo-desc { color: #374151; }
+.todo-meta { color: #6b7280; }
+@media (min-width: 640px) {
+.todo-items { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1024px) {
+.todo-items { grid-template-columns: repeat(3, 1fr); }
+    }

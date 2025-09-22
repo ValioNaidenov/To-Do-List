@@ -1,0 +1,10 @@
+.todo-list-admin .card {
+background: #fff;
+padding: 17px;
+border: 1px solid #e2e8f0;
+border-radius: 9px;
+margin: 17px 0;
+}
+.button-link-delete {
+color: #b32d2e !important;
+}
